@@ -1,0 +1,5 @@
+projeto_logs/
+├── analisador.py       ← aqui vai o código Python
+├── logs.txt            ← aqui vai o arquivo de log simulado
+├── alertas.txt         ← será gerado automaticamente pelo script
+└── README.md           ← aqui vai a explicação do projeto

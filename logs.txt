@@ -1,0 +1,6 @@
+[INFO] Usuário logado com sucesso
+[WARNING] Tentativa de acesso não autorizado
+[ERROR] Falha na autenticação
+[INFO] Backup concluído
+[CRITICAL] Ataque detectado no servidor
+[ERROR] Senha incorreta

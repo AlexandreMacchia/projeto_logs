@@ -1,0 +1,4 @@
+[WARNING] Tentativa de acesso não autorizado
+[ERROR] Falha na autenticação
+[CRITICAL] Ataque detectado no servidor
+[ERROR] Senha incorreta
