@@ -3,3 +3,4 @@ projeto_logs/
 ├── logs.txt            ← aqui vai o arquivo de log simulado
 ├── alertas.txt         ← será gerado automaticamente pelo script
 └── README.md           ← aqui vai a explicação do projeto
+├── monitoramento.py    ← script para monitorar o arquivo de log em tempo real

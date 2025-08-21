@@ -1,0 +1,4 @@
+[INFO] 2025-08-21 12:19:46 - Uso de disco em 31.0% - dentro do limite
+[INFO] 2025-08-21 12:22:59 - Uso de disco em 31.0% - dentro do limite
+[INFO] 2025-08-21 13:08:45 - Uso de disco em 31.1% - dentro do limite
+[INFO] 2025-08-21 13:09:27 - Uso de disco em 31.1% - dentro do limite

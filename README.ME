@@ -9,17 +9,36 @@ Este projeto é um script simples em Python que analisa arquivos de log e identi
 3. Digite o caminho do arquivo de log quando solicitado
 4. Os alertas serão exibidos no terminal e salvos em `alertas.txt`
 
-## 📂 Estrutura do projeto
+## 📡 Monitoramento automático
 
-- `analisador.py`: Script principal que analisa os logs
-- `logs.txt`: Arquivo com logs simulados
-- `alertas.txt`: Gerado automaticamente com os alertas encontrados
-- `README.md`: Documentação e instruções do projeto
+1. 1. Execute o script de monitoramento com: `python monitoramento.py`
+2. O script ficará observando o arquivo logs.txt em tempo real  
+3. Novas linhas serão analisadas automaticamente e alertas serão gerados
 
-## 💡 Próximos passos
+##📂 Estrutura do projeto
 
-- Criar uma interface gráfica com Tkinter para facilitar o uso
-- Transformar o script em uma API com Flask para análise via web
-- Adicionar filtros por tipo de alerta (ERROR, WARNING, CRITICAL)
-- Agendar execução automática com a biblioteca `schedule` ou via cron
-- Criar visualizações com gráficos usando Matplotlib ou Plotly
+| Arquivo         | Descrição                                                                  |
+|-----------------|----------------------------------------------------------------------------|
+| analisador.py   | Script principal que analisa os logs                                       |
+| monitoramento.py| Script que monitora o arquivo de log em tempo real                         |
+| logs.txt        | Arquivo com logs simulados                                                 |
+| alertas.txt     | Gerado automaticamente com os alertas encontrados                          |
+| README.md       | Documentação e instruções do projeto                                       |
+
+📦 Dependências
+
+Este projeto utiliza a biblioteca psutil para monitoramento de arquivos.
+
+Instale com: `pip install psutil`
+
+📌 Exemplo de saída
+
+Ao detectar uma linha crítica no log, o script exibe e salva: `[INFO] 2025-08-21 12:39:00 - ALERTA: CRITICAL - Falha no sistema detectada`
+
+## 💡 Próximos passos: 
+
+- 🖼️ Criar uma interface gráfica com Tkinter para facilitar o uso  
+- 🌐 Transformar o script em uma API com Flask para análise via web  
+- 🔍 Adicionar filtros por tipo de alerta (ERROR, WARNING, CRITICAL)  
+- ⏰ Agendar execução automática com a biblioteca schedule ou via cron  
+- 📊 Criar visualizações com gráficos usando Matplotlib ou Plotly

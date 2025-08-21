@@ -15,7 +15,7 @@ if __name__ == "__main__":
     caminho = "logs.txt"
     resultados = analisar_logs(caminho)
 
-    print("🚨 Alertas encontrados:")
+    print("Alertas encontrados:")
     for alerta in resultados:
         print(alerta)
 
